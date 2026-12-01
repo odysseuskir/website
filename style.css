@@ -1,10 +1,10 @@
 /* Variables */
 :root {
-    --bg: #171717;
-    --text: #e8e8e8;
-    --muted: #999;
-    --accent: #58a6ff;
-    --border: #333;
+    --bg: #18162C;
+    --text: #F0DCF7;
+    --muted: #A091AB;
+    --accent: #7D9CF9;
+    --border: #343149;
     --max-width: 780px;
 }
 
@@ -19,7 +19,7 @@ body {
     padding: 2rem 1.5rem 4rem;
     background-color: var(--bg);
     color: var(--text);
-    font-family: 'Ubuntu', sans-serif;
+    font-family: "Liberation Mono", monospace;
     font-size: 1rem;
     line-height: 1.7;
 }
