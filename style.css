@@ -1,4 +1,3 @@
-/* Variables */
 :root {
     --bg: #18162C;
     --text: #F0DCF7;
@@ -8,7 +7,6 @@
     --max-width: 780px;
 }
 
-/* Reset & base */
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -24,7 +22,15 @@ body {
     line-height: 1.7;
 }
 
-/* Links */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
 a, a:visited {
     color: var(--accent);
     text-decoration: none;
@@ -34,10 +40,10 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Headings */
 h1 {
     font-size: 1.9rem;
     font-weight: 700;
+    line-height: 1.3;
     margin: 0 0 1rem;
 }
 
@@ -50,29 +56,24 @@ h2 {
 h3 {
     font-size: 1rem;
     font-weight: 500;
-    margin: 0.5rem 0 0.2rem;
+    line-height: 1.3;
+    margin: 0 0 0.4rem;
 }
 
 h4 {
     font-size: 0.95rem;
     font-weight: 400;
+    line-height: 1.3;
     color: var(--muted);
-    margin: 0 0 0.2rem;
+    margin: 0 0 0.1rem;
 }
 
-/* Dates */
 time {
     display: block;
     font-size: 0.85rem;
+    line-height: 1.3;
     color: var(--muted);
-    margin-bottom: 0.5rem;
-}
-
-/* Horizontal rules */
-hr.solid {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 2rem 0;
+    margin: 0 0 0.3rem;
 }
 
 hr {
@@ -81,38 +82,55 @@ hr {
     margin: 1.5rem 0;
 }
 
-/* Project entries */
 .project-entry {
     display: flex;
-    gap: 1.2rem;
     align-items: flex-start;
+    gap: 1.2rem;
 }
 
 .project-entry img {
     width: 64px;
     height: 64px;
-    border-radius: 8px;
     flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 8px;
     margin-top: 0.2rem;
 }
 
-/* Award entries */
-.award-entry h3 {
-    margin-bottom: 0.15rem;
+.project-entry > div {
+    min-width: 0;
 }
 
-/* Button */
+.profile-header {
+    margin-bottom: 1.5rem;
+}
+
+.profile-header h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.profile-header h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--muted);
+    margin: 0.35rem 0 0;
+}
+
 button {
     margin-left: 0.5rem;
+    padding: 0.1rem 0.6rem;
     background-color: transparent;
     color: var(--text);
     border: 1px solid var(--border);
-    padding: 0.1rem 0.6rem;
-    cursor: pointer;
-    font-family: 'Ubuntu', sans-serif;
-    font-size: 0.85rem;
     border-radius: 3px;
-    transition: border-color 0.15s;
+    cursor: pointer;
+    font-family: "Ubuntu", sans-serif;
+    font-size: 0.85rem;
+    transition: border-color 0.15s, color 0.15s;
 }
 
 button:hover {
@@ -120,7 +138,6 @@ button:hover {
     color: var(--accent);
 }
 
-/* Footer */
 footer {
     text-align: center;
     font-size: 0.85rem;
@@ -140,9 +157,9 @@ footer a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-top: 1rem;
-    flex-wrap: wrap;
 }
 
 .footer-badges img {
@@ -154,18 +171,24 @@ footer a:hover {
     opacity: 1;
 }
 
-/* Mobile */
 @media (max-width: 600px) {
     body {
         padding: 1.5rem 1rem 3rem;
     }
 
+    h3 {
+        margin-bottom: 0.15rem;
+    }
+
     .project-entry {
-        flex-direction: column;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1rem;
     }
 
     .project-entry img {
         width: 48px;
         height: 48px;
+        margin-top: 0.5rem;
     }
 }
